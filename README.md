@@ -1,6 +1,4 @@
 # Robot-Obstacle-Detection-and-Avoidance
-# Robot Obstacle Detection and Avoidance
-
 ## Project Overview
 This project is a 2D graphical simulation developed for a Computer Graphics course using C++ and the WinBGIm graphics library.
 
